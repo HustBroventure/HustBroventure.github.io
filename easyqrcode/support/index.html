@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EasyQrCode 的使用说明、常见问题和技术支持联系方式。">
+  <title>EasyQrCode 支持</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" data-keep-lang href="../">EasyQrCode</a>
+      <div class="langs">
+        <button type="button" data-set-lang="zh-Hans">简体中文</button>
+        <button type="button" data-set-lang="zh-Hant">繁體中文</button>
+        <button type="button" data-set-lang="en">English</button>
+      </div>
+    </div>
+    <div class="nav" style="margin-bottom: 16px;">
+      <a data-keep-lang data-lang="zh-Hans" href="../privacy/">隐私政策</a>
+      <a data-keep-lang data-lang="zh-Hans" href="./">支持</a>
+      <a data-keep-lang data-lang="zh-Hant" href="../privacy/" hidden>隱私權政策</a>
+      <a data-keep-lang data-lang="zh-Hant" href="./" hidden>支援</a>
+      <a data-keep-lang data-lang="en" href="../privacy/" hidden>Privacy Policy</a>
+      <a data-keep-lang data-lang="en" href="./" hidden>Support</a>
+    </div>
+
+    <article class="card" data-lang="zh-Hans" data-title="EasyQrCode 支持">
+      <h1>EasyQrCode 支持</h1>
+      <p>EasyQrCode 是一款在 Mac 本地生成、美化和导出二维码的工具，适用于 macOS 14 及更高版本。内容不会上传到我们的服务器。当前版本支持文本和网址，不包含屏幕扫码或批量生成。</p>
+      <nav class="toc" aria-label="本页内容">
+        <p>本页内容</p>
+        <ol>
+          <li><a href="#start">开始生成</a></li>
+          <li><a href="#style">美化与导出</a></li>
+          <li><a href="#settings">设置、历史和菜单栏</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系技术支持</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="start">开始生成</h2>
+      <ol>
+        <li>打开 EasyQrCode。左侧选择“文本”或“网址”。</li>
+        <li>输入内容。网址可以省略 <code>https://</code>，App 会按链接处理。输入后右侧会立即显示预览。</li>
+        <li>也可以先复制一段文字或链接，再点“粘贴并生成”，或使用快捷键 Shift-Command-V。</li>
+        <li>如果内容无法编码，或网址格式不正确，预览区会给出提示。请缩短内容，或改成有效的 http / https 地址后再试。</li>
+      </ol>
+
+      <h2 id="style">美化与导出</h2>
+      <ol>
+        <li>按需调整容错率、码眼、码点和配色。放入中心 Logo，或使用渐变、自定义双色时，容错率需要达到 Q 或 H。</li>
+        <li>中心 Logo 支持 PNG、JPEG 等常见图片，暂不支持 SVG。Logo 不宜超过码宽的 20%。</li>
+        <li>打开“上下标题”后，可以添加顶部和底部文案，并调整字号、对齐、底板和边距。</li>
+        <li>点“复制”把图片放到剪贴板，点“保存”导出 PNG 或 JPEG，点“预览”可把二维码钉在屏幕上查看。复制快捷键是 Shift-Command-C，保存是 Command-S，预览是 Shift-Command-P。</li>
+      </ol>
+
+      <h2 id="settings">设置、历史和菜单栏</h2>
+      <ul>
+        <li>在设置中可以切换简体中文、繁体中文和英文，选择主题色，设置默认容错率、文件名前缀和默认保存目录。</li>
+        <li>打开历史后，可以搜索备注或内容，给记录加星标、写备注、回填到编辑区，或删除记录。历史最多保留 100 条。</li>
+        <li>如果打开“显示菜单栏图标”，可以从菜单栏显示窗口、打开设置、粘贴并生成或退出 App。</li>
+        <li>如果打开“开机自启动”，系统可能要求你在“系统设置 → 通用 → 登录项”中允许 EasyQrCode。</li>
+      </ul>
+
+      <h2 id="faq">常见问题</h2>
+      <h3>二维码内容会上传吗？</h3>
+      <p>不会。生成、历史、草稿和设置都保存在这台 Mac 上。详细说明见 <a data-keep-lang href="../privacy/">隐私政策</a>。</p>
+      <h3>为什么提示网址无效？</h3>
+      <p>网址模式只接受 http 或 https 链接，并且不能包含空格。请检查是否漏写域名，或是否粘贴了多余文字。</p>
+      <h3>为什么提示内容编码不下？</h3>
+      <p>二维码能容纳的内容有上限。请缩短文本或链接后再生成。提高容错率也会减少可容纳的内容。</p>
+      <h3>手机扫不出来怎么办？</h3>
+      <p>先确认预览中的二维码完整、没有被裁切。尽量使用高对比配色，避免过浅的颜色。如果加了中心 Logo，请确认容错率是 Q 或 H，并缩小 Logo。透明背景在某些背景下也可能降低识别率，可先关闭透明背景再试。</p>
+      <h3>为什么不能把容错率调低，或无法添加 Logo？</h3>
+      <p>放入中心图片后，容错率不能低于 Q 25%。请先选择 Q 或 H，再添加 Logo。如果图片读不出来，请换成 PNG 或 JPEG。</p>
+      <h3>为什么无法保存到某个文件夹？</h3>
+      <p>请在设置中重新选择默认保存目录，或在保存时手动挑选位置。如果文件夹已被移动、改名，或系统收回了访问权限，也需要重新选择一次。</p>
+      <h3>粘贴并生成没有反应？</h3>
+      <p>请确认剪贴板里是文本，而不是图片或文件。App 只会在你主动执行该命令时读取剪贴板。</p>
+      <h3>如何删除历史记录？</h3>
+      <p>打开历史，可删除单条，也可清空全部。卸载 App 会删除应用内保存的历史、草稿和设置，但不会删除你已经导出的图片文件。</p>
+      <h3>如何关闭开机自启动或菜单栏图标？</h3>
+      <p>打开 EasyQrCode 设置，关闭对应开关即可。如果系统仍显示登录项，也可到“系统设置 → 通用 → 登录项”中关闭。</p>
+
+      <h2 id="contact">联系技术支持</h2>
+      <p>使用中遇到问题、想反馈建议，或咨询隐私相关事项，请发邮件至：</p>
+      <p class="email"><a href="mailto:hustbroventure@gmail.com">hustbroventure@gmail.com</a></p>
+      <p>开发者：Richard Lambert</p>
+      <p>来信时请尽量提供以下信息，方便复现问题：</p>
+      <ul>
+        <li>Mac 型号，以及 macOS 版本</li>
+        <li>EasyQrCode 版本</li>
+        <li>出现问题的操作步骤、输入内容和错误提示</li>
+        <li>如方便，可附截图。发送前请检查截图，移除与问题无关的私人内容</li>
+      </ul>
+      <p>我们会尽快回复。</p>
+    </article>
+
+    <article class="card" data-lang="zh-Hant" data-title="EasyQrCode 支援" hidden>
+      <h1>EasyQrCode 支援</h1>
+      <p>EasyQrCode 是一款在 Mac 本機產生、美化和匯出 QR Code 的工具，適用於 macOS 14 及更高版本。內容不會上傳到我們的伺服器。目前版本支援文字和網址，不包含螢幕掃碼或批次產生。</p>
+      <nav class="toc" aria-label="本頁內容">
+        <p>本頁內容</p>
+        <ol>
+          <li><a href="#start-hant">開始產生</a></li>
+          <li><a href="#style-hant">美化與匯出</a></li>
+          <li><a href="#settings-hant">設定、紀錄和選單列</a></li>
+          <li><a href="#faq-hant">常見問題</a></li>
+          <li><a href="#contact-hant">聯絡技術支援</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="start-hant">開始產生</h2>
+      <ol>
+        <li>打開 EasyQrCode。左側選擇「文字」或「網址」。</li>
+        <li>輸入內容。網址可以省略 <code>https://</code>，App 會按連結處理。輸入後右側會立即顯示預覽。</li>
+        <li>也可以先複製一段文字或連結，再點「貼上並產生」，或使用快捷鍵 Shift-Command-V。</li>
+        <li>如果內容無法編碼，或網址格式不正確，預覽區會給出提示。請縮短內容，或改成有效的 http / https 位址後再試。</li>
+      </ol>
+
+      <h2 id="style-hant">美化與匯出</h2>
+      <ol>
+        <li>按需調整容錯率、碼眼、碼點和配色。放入中心 Logo，或使用漸層、自訂雙色時，容錯率需要達到 Q 或 H。</li>
+        <li>中心 Logo 支援 PNG、JPEG 等常見圖片，暫不支援 SVG。Logo 不宜超過碼寬的 20%。</li>
+        <li>打開「上下標題」後，可以加入頂部和底部文案，並調整字級、對齊、底板和邊距。</li>
+        <li>點「複製」把圖片放到剪貼簿，點「儲存」匯出 PNG 或 JPEG，點「預覽」可把 QR Code 釘在螢幕上查看。複製快捷鍵是 Shift-Command-C，儲存是 Command-S，預覽是 Shift-Command-P。</li>
+      </ol>
+
+      <h2 id="settings-hant">設定、紀錄和選單列</h2>
+      <ul>
+        <li>在設定中可以切換簡體中文、繁體中文和英文，選擇主題色，設定預設容錯率、檔名前綴和預設儲存目錄。</li>
+        <li>打開紀錄後，可以搜尋備註或內容，為紀錄加上星號、撰寫備註、套用到編輯區，或刪除紀錄。紀錄最多保留 100 筆。</li>
+        <li>如果打開「顯示選單列圖示」，可以從選單列顯示視窗、打開設定、貼上並產生或結束 App。</li>
+        <li>如果打開「開機自動啟動」，系統可能要求你在「系統設定 → 一般 → 登入項目」中允許 EasyQrCode。</li>
+      </ul>
+
+      <h2 id="faq-hant">常見問題</h2>
+      <h3>QR Code 內容會上傳嗎？</h3>
+      <p>不會。產生、紀錄、草稿和設定都保存在這台 Mac 上。詳細說明見 <a data-keep-lang href="../privacy/">隱私權政策</a>。</p>
+      <h3>為什麼提示網址無效？</h3>
+      <p>網址模式只接受 http 或 https 連結，並且不能包含空格。請檢查是否漏寫網域，或是否貼上了多餘文字。</p>
+      <h3>為什麼提示內容編碼不下？</h3>
+      <p>QR Code 能容納的內容有上限。請縮短文字或連結後再產生。提高容錯率也會減少可容納的內容。</p>
+      <h3>手機掃不出來怎麼辦？</h3>
+      <p>先確認預覽中的 QR Code 完整、沒有被裁切。盡量使用高對比配色，避免過淺的顏色。如果加了中心 Logo，請確認容錯率是 Q 或 H，並縮小 Logo。透明背景在某些背景下也可能降低辨識率，可先關閉透明背景再試。</p>
+      <h3>為什麼不能把容錯率調低，或無法加入 Logo？</h3>
+      <p>放入中心圖片後，容錯率不能低於 Q 25%。請先選擇 Q 或 H，再加入 Logo。如果圖片讀不出來，請換成 PNG 或 JPEG。</p>
+      <h3>為什麼無法儲存到某個資料夾？</h3>
+      <p>請在設定中重新選擇預設儲存目錄，或在儲存時手動挑選位置。如果資料夾已被移動、重新命名，或系統收回了存取權限，也需要重新選擇一次。</p>
+      <h3>貼上並產生沒有反應？</h3>
+      <p>請確認剪貼簿裡是文字，而不是圖片或檔案。App 只會在你主動執行該命令時讀取剪貼簿。</p>
+      <h3>如何刪除產生紀錄？</h3>
+      <p>開啟紀錄，可刪除單筆，也可清空全部。解除安裝 App 會刪除應用程式內保存的紀錄、草稿和設定，但不會刪除你已經匯出的圖片檔。</p>
+      <h3>如何關閉開機自動啟動或選單列圖示？</h3>
+      <p>打開 EasyQrCode 設定，關閉對應開關即可。如果系統仍顯示登入項目，也可到「系統設定 → 一般 → 登入項目」中關閉。</p>
+
+      <h2 id="contact-hant">聯絡技術支援</h2>
+      <p>使用時遇到問題、想回饋建議，或諮詢隱私相關事項，請寄信至：</p>
+      <p class="email"><a href="mailto:hustbroventure@gmail.com">hustbroventure@gmail.com</a></p>
+      <p>開發者：Richard Lambert</p>
+      <p>來信時請盡量提供以下資訊，方便重現問題：</p>
+      <ul>
+        <li>Mac 型號，以及 macOS 版本</li>
+        <li>EasyQrCode 版本</li>
+        <li>出現問題的操作步驟、輸入內容和錯誤提示</li>
+        <li>如方便，可附截圖。傳送前請檢查截圖，移除與問題無關的私人內容</li>
+      </ul>
+      <p>我們會盡快回覆。</p>
+    </article>
+
+    <article class="card" data-lang="en" data-title="EasyQrCode Support" hidden>
+      <h1>EasyQrCode Support</h1>
+      <p>EasyQrCode is a Mac app for creating, styling, and exporting QR codes locally. It requires macOS 14 or later. Your content is not uploaded to our servers. This version supports text and URLs. Screen scanning and batch generation are not included.</p>
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#start-en">Create a QR code</a></li>
+          <li><a href="#style-en">Style and export</a></li>
+          <li><a href="#settings-en">Settings, history, and the menu bar</a></li>
+          <li><a href="#faq-en">FAQ</a></li>
+          <li><a href="#contact-en">Contact support</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="start-en">Create a QR code</h2>
+      <ol>
+        <li>Open EasyQrCode. Choose Text or URL on the left.</li>
+        <li>Enter the content. You can omit <code>https://</code> for a URL. The preview on the right updates as you type.</li>
+        <li>You can also copy text or a link first, then choose Paste & Generate, or press Shift-Command-V.</li>
+        <li>If the content cannot be encoded, or the URL is invalid, the preview area shows a message. Shorten the content, or use a valid http or https address, then try again.</li>
+      </ol>
+
+      <h2 id="style-en">Style and export</h2>
+      <ol>
+        <li>Adjust error correction, eye style, module style, and colors as needed. A center logo, gradient, or custom two-color style requires correction level Q or H.</li>
+        <li>Center logos can use common image formats such as PNG and JPEG. SVG is not supported. Keep the logo within about 20% of the code width.</li>
+        <li>Turn on Titles to add top and bottom text, then adjust size, alignment, background, and padding.</li>
+        <li>Copy places the image on the clipboard, Save exports PNG or JPEG, and Preview keeps the QR code on screen for viewing. The shortcuts are Shift-Command-C to copy, Command-S to save, and Shift-Command-P to pin.</li>
+      </ol>
+
+      <h2 id="settings-en">Settings, history, and the menu bar</h2>
+      <ul>
+        <li>In Settings you can switch among Simplified Chinese, Traditional Chinese, and English, choose a theme color, and set default error correction, filename prefix, and default save folder.</li>
+        <li>Open History to search notes or content, star an item, add a note, restore it to the editor, or delete it. History keeps up to 100 items.</li>
+        <li>If you show the menu bar icon, you can show the window, open settings, generate from the clipboard, or quit from the menu bar.</li>
+        <li>If you turn on launch at login, macOS may ask you to allow EasyQrCode in System Settings → General → Login Items.</li>
+      </ul>
+
+      <h2 id="faq-en">FAQ</h2>
+      <h3>Is my QR code content uploaded?</h3>
+      <p>No. Generation, history, drafts, and settings stay on this Mac. See the <a data-keep-lang href="../privacy/">Privacy Policy</a> for details.</p>
+      <h3>Why does the app say the URL is invalid?</h3>
+      <p>URL mode accepts only http or https links, and the address cannot contain spaces. Check that the domain is complete and that no extra text was pasted.</p>
+      <h3>Why does the app say the content cannot be encoded?</h3>
+      <p>A QR code can hold only a limited amount of content. Shorten the text or link and try again. Higher error correction also reduces how much content can fit.</p>
+      <h3>Why can’t my phone scan the code?</h3>
+      <p>First confirm the preview is complete and not cropped. Prefer high-contrast colors and avoid very light foregrounds. If you added a center logo, use correction level Q or H and keep the logo small. A transparent background can also reduce readability on some surfaces, so try turning it off.</p>
+      <h3>Why can’t I lower correction or add a logo?</h3>
+      <p>After a center image is added, correction cannot go below Q 25%. Choose Q or H first, then add the logo. If the image cannot be read, use PNG or JPEG instead.</p>
+      <h3>Why can’t I save to a folder?</h3>
+      <p>Choose the default save folder again in Settings, or pick a location when saving. If the folder was moved or renamed, or macOS revoked access, you need to choose it again.</p>
+      <h3>Why did Paste & Generate do nothing?</h3>
+      <p>Confirm the clipboard contains text, not an image or file. The app reads the clipboard only when you run that command.</p>
+      <h3>How do I delete history?</h3>
+      <p>Open History to delete one item or clear all items. Uninstalling the app removes history, drafts, and settings stored inside the app, but it does not delete image files you already exported.</p>
+      <h3>How do I turn off launch at login or the menu bar icon?</h3>
+      <p>Open EasyQrCode Settings and turn off the matching option. If the login item still appears, you can also turn it off in System Settings → General → Login Items.</p>
+
+      <h2 id="contact-en">Contact support</h2>
+      <p>For bugs, feedback, or privacy questions, email:</p>
+      <p class="email"><a href="mailto:hustbroventure@gmail.com">hustbroventure@gmail.com</a></p>
+      <p>Developer: Richard Lambert</p>
+      <p>Please include as much of the following as you can, so we can reproduce the issue:</p>
+      <ul>
+        <li>Your Mac model and macOS version</li>
+        <li>Your EasyQrCode version</li>
+        <li>The steps you took, the content you entered, and any error message</li>
+        <li>A screenshot if helpful. Please review it first and remove private content unrelated to the issue</li>
+      </ul>
+      <p>We will reply as soon as we can.</p>
+    </article>
+
+    <footer>EasyQrCode · Richard Lambert</footer>
+  </div>
+</body>
+</html>

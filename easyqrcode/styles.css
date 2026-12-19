@@ -1,0 +1,128 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --text: #1c1c1e;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  --accent: #2563eb;
+  --accent-soft: #eff6ff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111214;
+    --card: #1c1d21;
+    --text: #f3f4f6;
+    --muted: #9ca3af;
+    --line: #2d3036;
+    --accent: #60a5fa;
+    --accent-soft: #1e293b;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Segoe UI", sans-serif;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.wrap {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--text);
+}
+
+.nav, .langs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.nav a, .langs button {
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.langs button[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 28px;
+}
+
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 8px; }
+h2 { font-size: 18px; margin: 28px 0 8px; }
+h3 { font-size: 16px; margin: 20px 0 8px; }
+p, li { margin: 0 0 10px; }
+ul, ol { padding-left: 1.2em; margin: 0 0 12px; }
+.toc {
+  background: var(--accent-soft);
+  border-radius: 12px;
+  padding: 14px 16px 6px;
+  margin: 18px 0 8px;
+}
+.toc p { font-weight: 650; margin-bottom: 8px; }
+.toc ol { margin-bottom: 8px; }
+.meta, .muted { color: var(--muted); }
+.email {
+  display: inline-block;
+  margin: 8px 0 16px;
+  font-size: 20px;
+  font-weight: 650;
+}
+
+.home-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.home-grid a {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px;
+  color: var(--text);
+}
+
+.home-grid a:hover { text-decoration: none; border-color: var(--accent); }
+.home-grid strong { display: block; margin-bottom: 4px; }
+
+footer {
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 14px;
+}
